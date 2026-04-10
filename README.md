@@ -76,6 +76,16 @@ ungrouped:
 
 The command: `ansible-rulebook -i inventory.yml --rulebook a_webhook.yml --verbose`
 
+Then trigger the rulebook with curl:
+
+```shell
+curl -X POST http://localhost:8000 \
+  -H "Content-Type: application/json" \
+  -d '{
+    "message": "hello"
+  }'
+```
+
 The output:
 
 ```text
@@ -104,18 +114,6 @@ ok: [localhost] => {
 
 PLAY RECAP *********************************************************************
 localhost                  : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
-```
-
-## Resources
-
-Curl command to trigger it:
-
-```shell
-curl -X POST http://localhost:8000 \
-  -H "Content-Type: application/json" \
-  -d '{
-    "message": "hello"
-  }'
 ```
 
 ## References
