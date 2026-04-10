@@ -1,0 +1,10 @@
+[project]
+name = "rulebook-example"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ansible-dev-tools>=26.4.1",
+    "ansible-rulebook>=1.2.2",
+]
