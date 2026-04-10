@@ -1,0 +1,14 @@
+---
+- name: Rulebook example
+  hosts: localhost
+  sources:
+    - eda.builtin.webhook:
+        host: 127.0.0.1
+        port: 8000
+
+  rules:
+    - name: Say hello
+      condition: event.payload.message == "hello"
+      actions:
+        - run_playbook:
+            name: greet.yml

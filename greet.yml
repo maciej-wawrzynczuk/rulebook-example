@@ -1,0 +1,8 @@
+---
+- name: Answer to hello
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Say hello
+      ansible.builtin.debug:
+        msg: Hello my dear webhook
